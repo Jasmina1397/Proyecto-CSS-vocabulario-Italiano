@@ -1,6 +1,6 @@
 # 🎨 Vocabulario de colores en italiano
 
-Proyecto sencillo desarrollado con **HTML5** y **CSS3** para practicar estilos CSS mientras se aprenden los nombres de los colores en italiano.
+Proyecto sencillo para practicar estilos CSS mientras se aprenden los nombres de los colores en italiano.
 
 ##  Descripción
 
